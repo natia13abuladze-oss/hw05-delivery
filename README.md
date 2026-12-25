@@ -1,8 +1,8 @@
 # hw05-delivery
 
-```
-1. When order > 100 & Premium Subscriber = False.
 
+1. When order > 100 & Premium Subscriber = False.
+```
 Order: 102 Gel
 Distance: 15 Km
 Premium Subscriber: No
