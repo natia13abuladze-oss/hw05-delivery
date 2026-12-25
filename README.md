@@ -35,5 +35,5 @@ ReferenceError: ordertotal is not defined
 ``` 
 ``Cause:`` I wrote some two-word variable names in lowercase (for example ordertotal),
 but the variable is declared with a capital letter (orderTotal).
-JavaScript is case-sensitive, so it could not find the variable.
+so it could not find the variable.
 ``Fix:`` I changed the lowercase letters to capital letters so the names match.
