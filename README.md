@@ -33,6 +33,7 @@ console.log(`Final price including Delivery: ${ordertotal + finalFee}`)
                                                ^
 ReferenceError: ordertotal is not defined
 ``` 
-^^ I wrote couple of time variable with two words with lowercase, but the variable is with capital (FOR EX: orderTotal)
-and JavaScript could not fine it for reference.
-Fix: I changed lowercases with capital. 
+``Cause:`` I wrote some two-word variable names in lowercase (for example ordertotal),
+but the variable is declared with a capital letter (orderTotal).
+JavaScript is case-sensitive, so it could not find the variable.
+``Fix:`` I changed the lowercase letters to capital letters so the names match.
