@@ -27,3 +27,11 @@ Premium Subscriber: Yes
 Delivery Fee: 0
 Final price including Delivery: 200
 ```
+- Most common mistake 
+```c:\Users\nabul230\Documents\hw01-hello\delivery.js:33
+console.log(`Final price including Delivery: ${ordertotal + finalFee}`)
+                                               ^
+ReferenceError: ordertotal is not defined
+``` - I wrote couple of time variable with two words with lowercase but the variable is with capital (FOR EX:orderTotal)
+and JavaScript could not fine it for reference.
+Fix: I changed lowercases with capital. 
